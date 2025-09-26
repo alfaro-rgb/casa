@@ -1,0 +1,80 @@
+.casa {
+width: 500px;
+height: 300px;
+margin:auto;
+
+
+display: grid;
+grid-template-columns: 75% 1fr;
+grid-template-rows: 1fr 1fr;
+}
+
+
+.cuarto-segundo-nivel{
+    background-image: url(assets/texturas-blancas-paredes_74190-2830.jpg);
+display:flex;
+justify-content: center;
+align-items: center;
+border: 1px solid black;
+}
+
+.ventana{
+      background-image: url(assets/images\ \(2\).jpeg);
+    width: 90%;
+    height: 90%;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: end;
+    display: flex;
+}
+
+.techo{
+ 
+    display: flex;
+    align-items: end;
+
+}
+
+.pared{
+width: 100%;
+height: 25%;
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  background-image: url(assets/texturas-blancas-paredes_74190-2830.jpg);
+
+}
+
+.pared div{
+border: 1px solid black;
+
+
+}
+
+.entrada {
+      background-image: url(assets/texturas-blancas-paredes_74190-2830.jpg);
+display: flex;
+justify-content: center;
+align-items: end;
+}
+
+.puerta {
+    background-image: url(assets/istockphoto-1415858611-612x612.jpg);
+    background-size: 150%;
+    width: 75px;
+    height: 120px;
+
+}
+
+.garage {
+  background-image: url(assets/texturas-blancas-paredes_74190-2830.jpg);
+display: flex;
+justify-content: center;
+align-items: end;
+}
+
+.porton{
+    width: 90%;
+    height: 90%;
+     background-image: url(assets/668efc586e3a91.37435953.jpg);
+
+}
